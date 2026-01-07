@@ -1,0 +1,44 @@
+body{
+    background-image: url(../assets/images/cover.png);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+}
+
+
+
+.mage{
+    font-weight: 600;
+    color:blue;
+    position: absolute;
+    top:10%;
+    left:2%;
+    font-size: 40px;
+    display: inline-block;
+    line-height: 90px;
+}
+
+.mech{
+    font-weight: 600;
+    color:red;
+    position: absolute;
+    display: inline-block;
+    top:10%;
+    right:1%;
+    font-size: 40px;
+    line-height: 90px;
+}
+
+#language{
+    position: fixed;
+    bottom: 50px;
+    font-size: 20px;
+    left: 100px; 
+    width: 100px;
+    height: 70px;
+}
